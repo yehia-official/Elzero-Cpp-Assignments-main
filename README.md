@@ -24,7 +24,7 @@
 - [Assignments](#-assignments)
 - [Important Notes From Videos](#important-notes-from-videos)
 - [How to Contribute](#-how-to-contribute)
-- [License](#-license)
+- [License](#license)
 
 ---
 
