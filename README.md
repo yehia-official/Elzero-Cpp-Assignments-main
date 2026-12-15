@@ -24,7 +24,7 @@
 - [Assignments](#-assignments)
 - [Important Notes From Videos](#important-notes-from-videos)
 - [How to Contribute](#-how-to-contribute)
-- [License](#-license)
+- [License](#license)
 
 ---
 
@@ -90,4 +90,9 @@ Contributions are welcome! If you have a suggestion, a fix, or a better solution
 3.  Make your changes.
 4.  Submit a **pull request**.
 
-Alternatively, if you spot an issue with any of the solutions, please [open an issue](https://github.com/OWNER/REPO/issues) and describe the problem in detail.
+Alternatively, if you spot an issue with any of the solutions, please [open an issue](https://github.com/yehia-official/Elzero-Cpp-Assignments-main/issues) and describe the problem in detail.
+
+
+## License
+
+This repository is licensed under the MIT License. See [LICENSE](./LICENSE).
